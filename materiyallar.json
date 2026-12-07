@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Kuchli va noyob parol",
+    "summary": "Har bir hisob uchun alohida, uzun parol tanlang.",
+    "detail": "Boshqa saytlarda ishlatmagan uzun parol tanlash va imkon bo‘lsa ikki bosqichli himoyani yoqish hisob xavfsizligini oshiradi. Haqiqiy parolingizni namuna maydonlariga kiritmang."
+  },
+  {
+    "title": "Fishing xabarlarini tanish",
+    "summary": "Shoshiltiruvchi xabar va shubhali havolalarga ehtiyot bo‘ling.",
+    "detail": "Yuboruvchining manzilini tekshiring. Parol yoki tasdiqlash kodini so‘ragan havolani ochmang; zarur bo‘lsa, tashkilot bilan uning rasmiy sayti orqali bog‘laning."
+  },
+  {
+    "title": "Qurilmani yangilab turish",
+    "summary": "Tizim va ilovalarning yangilanishlarini o‘rnating.",
+    "detail": "Yangilanishlar xatolarni tuzatishi va himoyani yaxshilashi mumkin. Ilovalarni ishonchli manbalardan oling va noma’lum fayllarni ishga tushirmang."
+  }
+]
